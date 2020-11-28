@@ -1,4 +1,4 @@
-### Wrexus Controls Upgrade Wiki
+# Wrexus Controls Upgrade Wiki
 
 ## Task Tracking
 Complete Tasks
