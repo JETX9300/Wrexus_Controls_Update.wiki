@@ -1,7 +1,7 @@
 # Wrexus Controls Upgrade Wiki
 
 ## Task Tracking
-* Complete Tasks
+* Completed Tasks
 * Current Task
 * Future Tasks
 
