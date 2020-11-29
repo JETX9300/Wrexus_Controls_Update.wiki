@@ -16,6 +16,7 @@
   * [Relays 5v Trigger](#Relays-5v-Trigger)
   * [RJ45 Jacks](#RJ45-Jacks)
   * [74HC165 Shift Register](#74HC165-Shift-Register)
+  * [74HC595 Shift Register](#74HC595-Shift-Register)
 * [Lighting](#Lighting)
   * [Individual WS2812B RGBW Lights](#Individual-WS2812B-RGBW-Lights)
   * [NeoPixel Stick](#NeoPixel-Stick)
@@ -210,6 +211,18 @@ Description
 
 Uses
 * These ICs will be used to expand the input IO of the Arduino Mega.  Mostly used to read the state of the over head switches
+
+
+## 74HC595 Shift Register
+<img src="https://images-na.ssl-images-amazon.com/images/I/51FPxPUGXDL._AC_SL1000_.jpg" width="100" height="70">
+
+Description
+* 8 output serial in parallel out shift register.
+
+[Mouser Link](https://www.mouser.com/ProductDetail/595-SN74HC595N)
+
+Uses
+* These ICs will be used to expand the output IO of the Arduino Mega.  Mostly used to drive other items that require a 5v signal, such as the 5v trigger relays
 
 
 # Lighting
