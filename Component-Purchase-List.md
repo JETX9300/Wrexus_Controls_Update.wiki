@@ -17,6 +17,7 @@
   * [RJ45 Jacks](#RJ45-Jacks)
   * [74HC165 Shift Register](#74HC165-Shift-Register)
   * [74HC595 Shift Register](#74HC595-Shift-Register)
+  * [TPIC6B595N Shift Register](#TPIC6B595N-Shift-Register)
 * [Lighting](#Lighting)
   * [Individual WS2812B RGBW Lights](#Individual-WS2812B-RGBW-Lights)
   * [NeoPixel Stick](#NeoPixel-Stick)
@@ -223,6 +224,18 @@ Description
 
 Uses
 * These ICs will be used to expand the output IO of the Arduino Mega.  Mostly used to drive other items that require a 5v signal, such as the 5v trigger relays
+
+
+## TPIC6B595N Shift Register
+<img src="https://images-na.ssl-images-amazon.com/images/I/51FPxPUGXDL._AC_SL1000_.jpg" width="100" height="70">
+
+Description
+* 8 output serial in parallel out shift register that is able to control higher voltage loads
+
+[Mouser Link](https://www.mouser.com/ProductDetail/595-TPIC6B595N)
+
+Uses
+* These ICs will be used to expand the output IO of the Arduino Mega.  Mostly used to drive other items that require a 12v signal, such as car relays.
 
 
 # Lighting
