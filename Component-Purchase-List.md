@@ -4,6 +4,7 @@
   * [Mini On/Off/On Switches](#Mini-OnOffOn-Switches)
 * [Integrated Circuits/Parts](#Integrated-CircuitsParts)
   * [Dip IC Sockets](#Dip-IC-Sockets)
+  * [Arduino Mega](#Arduino-Mega)
 * [Lighting](#Lighting)
   * [Individual WS2812B RGBW Lights](#Individual-WS2812B-RGBW-Lights)
   * [NeoPixel Stick](#NeoPixel-Stick)
@@ -49,6 +50,17 @@ Description
 
 Uses
 * All prototype circuit boards that require an integrated circuit will use one of these sockets.  This allows for moving the same components around easily and making sure that ICs are not damaged while soldering.
+
+## Arduino Mega
+<img src="https://images-na.ssl-images-amazon.com/images/I/71vDC-VUbmL._AC_SL1500_.jpg" width="100" height="67">
+
+Description
+* C++ based Arduino micro controller.
+
+[Amazon Link](https://www.amazon.com/gp/product/B01H4ZLZLQ/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
+
+Uses
+* This is the heart of the project.  All code and all IO will be from this device.  It will most likely be housed in the trunk.
 
 
 # Lighting
