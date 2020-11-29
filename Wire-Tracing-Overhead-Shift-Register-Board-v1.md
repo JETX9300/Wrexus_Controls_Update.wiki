@@ -39,10 +39,10 @@
 # Shift Register 2
 1. SH/LD    <- [Arduino Mega Pin 23](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#digital)
 1. CLK      <- [Arduino Mega Pin 29](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#digital)
-1. E        <- Switch Input
-1. F        <- Switch Input
-1. G        <- Switch Input
-1. H        <- Switch Input
+1. E        <- [Switch 12 Pin 2](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-12---gmrs)
+1. F        <- [Switch 12 Pin 0](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-12---gmrs)
+1. G        <- [Switch 15 Pin 0](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-15---drivers-side-map-light)
+1. H        <- [Switch 16 Pin 0](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-16---dome-light-settings)
 1. -QH      -> NO CONNECTION
 1. GND      <- [Arduino Mega Pin GND.1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#power)
 1. QH       -> [Overhead Shift Register Board v1 - Shift 1 - Pin SER](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-1)
@@ -50,6 +50,6 @@
 1. A        <- [Switch 8 Pin 0](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-8---off-road-mode)
 1. B        <- [Switch 9 Pin 0](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-9---hazard-mode)
 1. C        <- [Switch 10 Pin 0](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-10---all-on)
-1. D        <- Switch Input
+1. D        <- [Switch 11 Pin 0](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-11---observatory-mode)
 1. CLK INH  <- [Arduino Mega Pin 25](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#digital)
 1. VCC      <- [Arduino Mega Pin 5V.1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#power)
