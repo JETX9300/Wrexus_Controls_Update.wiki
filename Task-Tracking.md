@@ -28,6 +28,7 @@
 [Back to Completed Tasks](#Completed-Tasks)
 [Back to Current Tasks](#Current-Tasks)
 * Look into 12v to 5v voltage regulators so power can be supplied at the circuit devices instead of supplied from the Arduino
+* Test the use of the TPIC6B595 with normal 12v relays.  This may end up replacing the 5V trigger relays in most cases.
 * Research controlling non addressable RGBW light strips with a Neo Pixel type control chip.
 * Hookup control of existing main, side, and rear lights.
 * Purchase and implement new rear light bar control
