@@ -61,7 +61,7 @@
 * 21 SCL->
 
 ## Digital
-* 5V.2  ->
+* 5V.2  -> [NeoPixel Stick Pin 5VDC](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-NeoPixel-Stick#inputs)
 * 5V.3  ->
 * 22    ->
 * 23    ->
@@ -72,7 +72,7 @@
 * 28    ->
 * 29    ->
 * 30    ->
-* 31    ->
+* 31    -> [NeoPixel Stick Pin DIN](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-NeoPixel-Stick#inputs)
 * 32    ->
 * 33    ->
 * 34    ->
@@ -95,5 +95,5 @@
 * 51    ->
 * 52    ->
 * 53    ->
-* GND.4 ->
+* GND.4 -> [NeoPixel Stick Pin GND](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-NeoPixel-Stick#inputs)
 * GND.5 ->
