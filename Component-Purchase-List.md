@@ -5,6 +5,7 @@
 * [Integrated Circuits/Parts](#Integrated-CircuitsParts)
   * [Dip IC Sockets](#Dip-IC-Sockets)
   * [Arduino Mega](#Arduino-Mega)
+  * [Header Sockets Male & Female](#Header-Sockets-Male-&-Female)
 * [Lighting](#Lighting)
   * [Individual WS2812B RGBW Lights](#Individual-WS2812B-RGBW-Lights)
   * [NeoPixel Stick](#NeoPixel-Stick)
@@ -40,6 +41,7 @@ Uses
 
 # Integrated Circuits/Parts
 
+
 ## Dip IC Sockets
 <img src="https://images-na.ssl-images-amazon.com/images/I/71n43cAyWUL._AC_SL1500_.jpg" width="100" height="72">
 
@@ -51,6 +53,7 @@ Description
 Uses
 * All prototype circuit boards that require an integrated circuit will use one of these sockets.  This allows for moving the same components around easily and making sure that ICs are not damaged while soldering.
 
+
 ## Arduino Mega
 <img src="https://images-na.ssl-images-amazon.com/images/I/71vDC-VUbmL._AC_SL1500_.jpg" width="100" height="67">
 
@@ -61,6 +64,18 @@ Description
 
 Uses
 * This is the heart of the project.  All code and all IO will be from this device.  It will most likely be housed in the trunk.
+
+
+## Header Sockets Male & Female
+<img src="https://images-na.ssl-images-amazon.com/images/I/61rsaLTHYsL._AC_SL1000_.jpg" width="100" height="95">
+
+Description
+* Header pins can be soldered onto circuit boards to allow quick disconnect of items off the board.
+
+[Amazon Link](https://www.amazon.com/gp/product/B078GPKMY5/ref=ppx_yo_dt_b_asin_title_o08_s01?ie=UTF8&psc=1)
+
+Uses
+* Any connections to items off a circuit board will use these header pins.  This will allow for easy testing and assembly/disassembly of various pieces of this project.
 
 
 # Lighting
