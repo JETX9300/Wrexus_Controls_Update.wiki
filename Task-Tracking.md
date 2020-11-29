@@ -1,4 +1,6 @@
 # Completed Tasks
+[Back to Current Tasks](#Current-Tasks)
+[Back to Future Tasks](#Future-Tasks)
 * Research and work with 74HC165 shift registers to allow for expandable inputs
 * Research and work with 74HC595 shift registers to allow for expandable Outputs
 * Research and work with SW2812 Individually addressed RGB LEDs "Neo Pixels"
@@ -13,7 +15,9 @@
     * Test worked fine, Neo Pixel data line needed its twisted pair companion line to be tied to ground to function properly.
     * Using shielded Cat5e cable will also help with noise.
 
-# Current Task
+# Current Tasks
+[Back to Completed Tasks](#Completed-Tasks)
+[Back to Future Tasks](#Future-Tasks)
 * Mockup final switch layout for overhead switches
     * Original Layout
     * ![Original Layout](https://i.imgur.com/pa3562el.jpg)
@@ -21,6 +25,8 @@
     * ![Mockup Layout v1](https://i.imgur.com/jxxdDb0l.jpg)
 
 # Future Tasks
+[Back to Completed Tasks](#Completed-Tasks)
+[Back to Current Tasks](#Current-Tasks)
 * Look into 12v to 5v voltage regulators so power can be supplied at the circuit devices instead of supplied from the Arduino
 * Research controlling non addressable RGBW light strips with a Neo Pixel type control chip.
 * Hookup control of existing main, side, and rear lights.
