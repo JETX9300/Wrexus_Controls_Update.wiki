@@ -6,6 +6,7 @@
   * [Dip IC Sockets](#Dip-IC-Sockets)
   * [Arduino Mega](#Arduino-Mega)
   * [Header Sockets Male & Female](#Header-Sockets-Male--Female)
+  * [Various Circuit Boards](#Various-Circuit-Boards)
 * [Lighting](#Lighting)
   * [Individual WS2812B RGBW Lights](#Individual-WS2812B-RGBW-Lights)
   * [NeoPixel Stick](#NeoPixel-Stick)
@@ -77,6 +78,20 @@ Description
 
 Uses
 * Any connections to items off a circuit board will use these header pins.  This will allow for easy testing and assembly/disassembly of various pieces of this project.
+
+
+## Various Circuit Boards
+<img src="https://images-na.ssl-images-amazon.com/images/I/91TQHOyI8uL._SL1500_.jpg" width="100" height="100">
+
+[Amazon Link](https://www.amazon.com/gp/product/B07FFDFLZ3/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1)
+
+<img src="https://images-na.ssl-images-amazon.com/images/I/71tsZ6sGFDL._AC_SL1001_.jpg" width="100" height="73">
+
+[Amazon Link](https://www.amazon.com/gp/product/B07ZNZVDL6/ref=ppx_yo_dt_b_asin_title_o06_s01?ie=UTF8&psc=1)
+
+<img src="https://images-na.ssl-images-amazon.com/images/I/61D-ZdrlIjL._AC_SL1001_.jpg" width="100" height="70">
+
+[Amazon Link](https://www.amazon.com/gp/product/B083GW1VB7/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)
 
 
 # Lighting
