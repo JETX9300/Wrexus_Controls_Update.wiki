@@ -43,15 +43,15 @@ Numbering goes from Drivers side to Passenger side, Front to Back.  Pin numberin
 * Pin 2 | On    -> [Shift 1 Pin 5](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-1)
 
 # Switch 8 - Off Road Mode
-* Pin 0 | On    ->
+* Pin 0 | On    -> [Shift 2 Pin 11](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-2)
 * Pin 1 | Power <- [Arduino Mega Pin 5V.1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#power)
 
 # Switch 9 - Hazard Mode
-* Pin 0 | On    ->
+* Pin 0 | On    -> [Shift 2 Pin 12](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-2)
 * Pin 1 | Power <- [Arduino Mega Pin 5V.1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#power)
 
 # Switch 10 - All On
-* Pin 0 | On    ->
+* Pin 0 | On    -> [Shift 2 Pin 13](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-2)
 * Pin 1 | Power <- [Arduino Mega Pin 5V.1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#power)
 
 # Switch 11 - Observatory Mode
