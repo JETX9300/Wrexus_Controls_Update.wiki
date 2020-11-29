@@ -7,6 +7,7 @@
   * [Arduino Mega](#Arduino-Mega)
   * [Header Sockets Male & Female](#Header-Sockets-Male--Female)
   * [Various Circuit Boards](#Various-Circuit-Boards)
+  * [Various Capacitors](#Various-Capacitors)
 * [Lighting](#Lighting)
   * [Individual WS2812B RGBW Lights](#Individual-WS2812B-RGBW-Lights)
   * [NeoPixel Stick](#NeoPixel-Stick)
@@ -92,6 +93,15 @@ Uses
 <img src="https://images-na.ssl-images-amazon.com/images/I/61D-ZdrlIjL._AC_SL1001_.jpg" width="100" height="70">
 
 [Amazon Link](https://www.amazon.com/gp/product/B083GW1VB7/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)
+
+
+## Various Capacitors
+<img src="https://images-na.ssl-images-amazon.com/images/I/81BakOsw7gL._SL1500_.jpg" width="100" height="100">
+
+[Amazon Link](https://www.amazon.com/gp/product/B01MSQOX0Q/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
+
+Uses
+* NeoPixels and shift registers both call for capacitors to smooth out the power.
 
 
 # Lighting
