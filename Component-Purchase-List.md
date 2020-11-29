@@ -1,11 +1,12 @@
 # Navigation
 * [User Inputs](#User-Inputs)
-    * [Mini On/Off/On Momentary Switches](#Mini-OnOffOn-Momentary-Switches)
-    * [Mini On/Off/On Switches](#Mini-OnOffOn-Switches)
+  * [Mini On/Off/On Momentary Switches](#Mini-OnOffOn-Momentary-Switches)
+  * [Mini On/Off/On Switches](#Mini-OnOffOn-Switches)
 * [Integrated Circuits/Parts](#Integrated-CircuitsParts)
+  * [Dip IC Sockets](#Dip-IC-Sockets)
 * [Lighting](#Lighting)
-    * [Individual WS2812B RGBW Lights](#Individual-WS2812B-RGBW-Lights)
-    * [NeoPixel Stick](#NeoPixel-Stick)
+  * [Individual WS2812B RGBW Lights](#Individual-WS2812B-RGBW-Lights)
+  * [NeoPixel Stick](#NeoPixel-Stick)
 * [Materials](#Materials)
 
 # User Inputs
@@ -34,6 +35,17 @@ Uses
 
 
 # Integrated Circuits/Parts
+
+## Dip IC Sockets
+![Dip IC Sockets](https://images-na.ssl-images-amazon.com/images/I/71yocNvvRPL._AC_SL1500_.jpg)
+
+Description
+* Assorted dip sockets that allow for Integrated Circuits to be installed and uninstalled without soldering. The socket itself must obviously be soldered.
+
+[Amazon Link](https://www.amazon.com/gp/product/B07CFWWQ1M/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
+
+Uses
+* All prototype circuit boards that require an integrated circuit will use one of these sockets.  This allows for moving the same components around easily and making sure that ICs are not damaged while soldering.
 
 
 # Lighting
