@@ -8,6 +8,7 @@
   * [Individual WS2812B RGBW Lights](#Individual-WS2812B-RGBW-Lights)
   * [NeoPixel Stick](#NeoPixel-Stick)
 * [Materials](#Materials)
+  * [Solid Core 22awg Wire](#Solid-Core-22awg-Wire)
 
 # User Inputs
 
@@ -78,3 +79,14 @@ Uses
 
 
 # Materials
+
+## Solid Core 22awg Wire
+<img src="https://images-na.ssl-images-amazon.com/images/I/61QZcHysbQL._AC_SL1000_.jpg" width="100" height="94">
+
+Description
+* Multiple rolls of solid core 22awg wire.
+
+[Amazon Link](https://www.amazon.com/gp/product/B07TX6BX47/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
+
+Uses
+* Used to make jumper connections on prototype circuit boards.
