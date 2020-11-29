@@ -3,10 +3,10 @@
 # Shift Register 0
 1. SH/LD    <- [Arduino Mega Pin 23](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#digital)
 1. CLK      <- [Arduino Mega Pin 29](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#digital)
-1. E        <- Switch Input
-1. F        <- Switch Input
-1. G        <- Switch Input
-1. H        <- Switch Input
+1. E        <- [Switch 2 Pin 2](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-2---side-light-bars)
+1. F        <- [Switch 2 Pin 0](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-2---side-light-bars)
+1. G        <- [Switch 3 Pin 2](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-3---rear-light-bar)
+1. H        <- [Switch 3 Pin 0](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-3---rear-light-bar)
 1. -QH      -> NO CONNECTION
 1. GND      <- [Arduino Mega Pin GND.1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#power)
 1. QH       -> [Arduino Mega Pin 27](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#digital)
