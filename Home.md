@@ -29,5 +29,5 @@
 * [Arduino Mega](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega)
 * [NeoPixel Stick](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-NeoPixel-Stick)
 * Overhead Switches
-* Overhead Shift Registers
+* [Overhead Shift Register Board v1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1)
 
