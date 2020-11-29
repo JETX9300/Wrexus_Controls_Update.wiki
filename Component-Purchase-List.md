@@ -23,6 +23,7 @@
   * [ABS Plastic Sheets (0.062in thick)](#ABS-Plastic-Sheets-0062in-thick)
   * [Flat Ribbon 8 Wire](#Flat-Ribbon-8-Wire)
   * [ABS Plastic Sheets (1/8in thick)](#ABS-Plastic-Sheets-18in-thick)
+  * [Frosted Acrylic Sheets](#Frosted-Acrylic-Sheets)
 
 # User Inputs
 
@@ -274,3 +275,15 @@ Description
 
 Uses
 * These slightly thicker plastic sheets will be used to hold the switches in the overhead console.
+
+
+## Frosted Acrylic Sheets
+<img src="https://images-na.ssl-images-amazon.com/images/I/513oMXqaNwL._SL1200_.jpg" width="100" height="83">
+
+Description
+* 12in x 12in x 1/8in Frosted Acrylic sheet
+
+[Amazon Link](https://www.amazon.com/gp/product/B07JZQRTL6/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
+
+Uses
+* These sheets will be used to defuse the light and allow a place to put labels for the indicator lights.
