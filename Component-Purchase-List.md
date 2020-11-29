@@ -2,6 +2,7 @@
 * [User Inputs](#User-Inputs)
   * [Mini On/Off/On Momentary Switches](#Mini-OnOffOn-Momentary-Switches)
   * [Mini On/Off/On Switches](#Mini-OnOffOn-Switches)
+  * [Mini On/Off Switches](#Mini-OnOff-Switches)
 * [Integrated Circuits/Parts](#Integrated-CircuitsParts)
   * [Dip IC Sockets](#Dip-IC-Sockets)
   * [Arduino Mega](#Arduino-Mega)
@@ -19,6 +20,7 @@
 
 # User Inputs
 
+
 ## Mini On/Off/On Momentary Switches
 <img src="https://images-na.ssl-images-amazon.com/images/I/51soshMW-QL._AC_SL1000_.jpg" width="47" height="100">
 
@@ -30,6 +32,7 @@ Description
 Uses
 * Used during testing.  These will be replaced with heavy duty switches for the final build.
 
+
 ## Mini On/Off/On Switches
 <img src="https://images-na.ssl-images-amazon.com/images/I/51soshMW-QL._AC_SL1000_.jpg" width="47" height="100">
 
@@ -37,6 +40,18 @@ Description
 * Miniature switches with 2 on positions and 1 off position.  The switch will remain at the last position chosen.
 
 [Amazon Link](https://www.amazon.com/gp/product/B01LY55XEG/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
+
+Uses
+* Used during testing.  These will be replaced with heavy duty switches for the final build.
+
+
+## Mini On/Off Switches
+<img src="https://images-na.ssl-images-amazon.com/images/I/51xM2UFLCcL._AC_SL1000_.jpg" width="47" height="100">
+
+Description
+* Miniature switches with 1 on position and 1 off position.  The switch will remain at the last position chosen.
+
+[Amazon Link](https://www.amazon.com/gp/product/B01GZS7FJO/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
 
 Uses
 * Used during testing.  These will be replaced with heavy duty switches for the final build.
