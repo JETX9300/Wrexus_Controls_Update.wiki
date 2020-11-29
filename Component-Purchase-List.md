@@ -13,6 +13,7 @@
   * [Solid Core 22awg Wire](#Solid-Core-22awg-Wire)
   * [Stranded 22awg Wire](#Stranded-22awg-Wire)
   * [ABS Plastic Sheets (0.062in thick)](#ABS-Plastic-Sheets-0062in-thick)
+  * [Flat Ribbon 8 Wire](#Flat-Ribbon-8-Wire)
 
 # User Inputs
 
@@ -143,3 +144,15 @@ Description
 
 Uses
 * Material to form around some of the area lighting and indicator lights
+
+
+## Flat Ribbon 8 Wire
+<img src="https://images-na.ssl-images-amazon.com/images/I/51EL-kVXmRL._AC_.jpg" width="100" height="80">
+
+Description
+* PC accessory cable that pairs 8 wires side by side.
+
+[Amazon Link](https://www.amazon.com/gp/product/B0762ZCRYN/ref=ppx_yo_dt_b_asin_title_o08_s01?ie=UTF8&psc=1)
+
+Uses
+* These paired wires will bring 5v between the witch registers and the switches.  This will help tame the rats nest of wires that will inevitably be in the other head console
