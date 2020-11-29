@@ -7,8 +7,8 @@
 * IOREF ->
 * RESET ->
 * 3.3V  ->
-* 5V.1  ->
-* GND.1 ->
+* 5V.1  -> [Overhead Shift Register Board v1 - Shift 0 - Pin 16](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-0)
+* GND.1 -> [Overhead Shift Register Board v1 - Shift 0 - Pin 8](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-0)
 * GND.2 ->
 * VIN   ->
 
@@ -64,13 +64,13 @@
 * 5V.2  -> [NeoPixel Stick Pin 5VDC](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-NeoPixel-Stick#inputs)
 * 5V.3  ->
 * 22    ->
-* 23    ->
+* 23    -> [Overhead Shift Register Board v1 - Shift 0 - Pin 1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-0)
 * 24    ->
-* 25    ->
+* 25    -> [Overhead Shift Register Board v1 - Shift 0 - Pin 15](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-0)
 * 26    ->
-* 27    ->
+* 27    <- [Overhead Shift Register Board v1 - Shift 0 - Pin 9](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-0)
 * 28    ->
-* 29    ->
+* 29    -> [Overhead Shift Register Board v1 - Shift 0 - Pin 2](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-0)
 * 30    ->
 * 31    -> [NeoPixel Stick Pin DIN](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-NeoPixel-Stick#inputs)
 * 32    ->
