@@ -22,6 +22,7 @@
   * [Stranded 22awg Wire](#Stranded-22awg-Wire)
   * [ABS Plastic Sheets (0.062in thick)](#ABS-Plastic-Sheets-0062in-thick)
   * [Flat Ribbon 8 Wire](#Flat-Ribbon-8-Wire)
+  * [ABS Plastic Sheets (1/8in thick)](#ABS-Plastic-Sheets-18in-thick)
 
 # User Inputs
 
@@ -261,3 +262,15 @@ Description
 
 Uses
 * These paired wires will bring 5v between the witch registers and the switches.  This will help tame the rats nest of wires that will inevitably be in the other head console
+
+
+## ABS Plastic Sheets (1/8in thick)
+<img src="https://images-na.ssl-images-amazon.com/images/I/B1oM7ujHwwS._AC_SL1500_.jpg" width="100" height="100">
+
+Description
+* 12in x 12in x 1/8in ABS plastic sheets.
+
+[Amazon Link](https://www.amazon.com/gp/product/B0007WTF02/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)
+
+Uses
+* These slightly thicker plastic sheets will be used to hold the switches in the overhead console.
