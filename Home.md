@@ -1,7 +1,7 @@
 # Wrexus Controls Upgrade Wiki
 
 ## Task Tracking
-* Completed Tasks
+* [Completed Tasks](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Task-Tracking#completed-tasks)
 * Current Task
 * Future Tasks
 
