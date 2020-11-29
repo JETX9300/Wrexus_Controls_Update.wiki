@@ -10,7 +10,7 @@
 * [Materials](#Materials)
   * [Solid Core 22awg Wire](#Solid-Core-22awg-Wire)
   * [Stranded 22awg Wire](#Stranded-22awg-Wire)
-  * [ABS Plastic Sheets (0.062in thick)](#ABS-Plastic-Sheets-0.062in-thick)
+  * [ABS Plastic Sheets (0.062in thick)](#ABS-Plastic-Sheets-0062in-thick)
 
 # User Inputs
 
