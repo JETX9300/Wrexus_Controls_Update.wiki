@@ -26,7 +26,7 @@
 * Observatory
 
 ## Wire Tracing
-* Arduino Mega
+* [Arduino Mega](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega)
 * Overhead Switches
 * Overhead Shift Registers
 
