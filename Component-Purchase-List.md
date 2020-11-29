@@ -1,0 +1,40 @@
+# Navigation
+* [User Inputs](#User-Inputs)
+    * [Mini On/Off/On Momentary Switches](#Mini-On/Off/On-Momentary-Switches)
+* [Integrated Circuits / Parts](#Integrated-Circuits/Parts)
+* [Lighting](#Lighting)
+    * [Individual WS2812B RGBW Lights](#Individual-WS2812B-RGBW-Lights)
+* [Materials](#Materials)
+
+# User Inputs
+
+## Mini On/Off/On Momentary Switches
+![Switch](https://images-na.ssl-images-amazon.com/images/I/51soshMW-QL._AC_SL1000_.jpg)
+
+Description
+* Miniature switches with 2 on positions and 1 off position.  The resting state of the switch is in the Off position.  When an on position is selected it will only remain on until the user lets go of the switch.  At that point the switch returns to the off state.
+
+[Amazon Link](https://www.amazon.com/gp/product/B01LYGWWHA/ref=ppx_yo_dt_b_asin_title_o05_s01?ie=UTF8&psc=1)
+
+Uses
+* Used during testing.  These will be replaced with heavy duty switches for the final build.
+
+
+# Integrated Circuits/Parts
+
+
+# Lighting
+
+## Individual WS2812B RGBW Lights
+![RGBW LED](https://images-na.ssl-images-amazon.com/images/I/612GhPQRO0L._AC_SL1100_.jpg)
+
+Description
+* RGBW lights that can be broken apart and used individually.
+
+[Amazon Link](https://www.amazon.com/gp/product/B07CBTMSTW/ref=ppx_yo_dt_b_asin_title_o05_s01?ie=UTF8&psc=1)
+
+Uses
+* Used mostly in testing
+* May be used for indicators but a 12v version may be looked into.
+
+# Materials
