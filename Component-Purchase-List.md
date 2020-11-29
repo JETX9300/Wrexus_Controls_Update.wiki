@@ -201,7 +201,7 @@ Uses
 
 
 ## 74HC165 Shift Register
-<img src="https://www.mouser.com/images/texasinstruments/images/ITP_TI_PDIP-16_N_t.jpg" width="100" height="100">
+<img src="https://www.mouser.com/images/texasinstruments/sm/ITP_TI_PDIP-16_N_t.jpg" width="100" height="100">
 
 Description
 * 8 input parallel in serial out shift register.
