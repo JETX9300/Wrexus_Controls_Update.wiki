@@ -1,1 +1,1 @@
-![Overhead Shift Register Board](https://i.imgur.com/pa3562el.jpg)
+![Overhead Shift Register Board v1](https://i.imgur.com/0yLJT7wl.jpg)
