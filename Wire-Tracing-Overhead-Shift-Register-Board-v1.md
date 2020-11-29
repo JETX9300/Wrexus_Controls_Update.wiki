@@ -47,9 +47,9 @@
 1. GND      <- [Arduino Mega Pin GND.1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#power)
 1. QH       -> [Overhead Shift Register Board v1 - Shift 1 - Pin SER](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-1)
 1. SER      -> NO CONNECTION
-1. A        <- Switch Input
-1. B        <- Switch Input
-1. C        <- Switch Input
+1. A        <- [Switch 8 Pin 0](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-8---off-road-mode)
+1. B        <- [Switch 9 Pin 0](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-9---hazard-mode)
+1. C        <- [Switch 10 Pin 0](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-10---all-on)
 1. D        <- Switch Input
 1. CLK INH  <- [Arduino Mega Pin 25](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#digital)
 1. VCC      <- [Arduino Mega Pin 5V.1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#power)
