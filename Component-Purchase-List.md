@@ -5,7 +5,7 @@
 * [Integrated Circuits/Parts](#Integrated-CircuitsParts)
   * [Dip IC Sockets](#Dip-IC-Sockets)
   * [Arduino Mega](#Arduino-Mega)
-  * [Header Sockets Male & Female](#Header-Sockets-Male-&-Female)
+  * [Header Sockets Male & Female](#Header-Sockets-Male--Female)
 * [Lighting](#Lighting)
   * [Individual WS2812B RGBW Lights](#Individual-WS2812B-RGBW-Lights)
   * [NeoPixel Stick](#NeoPixel-Stick)
