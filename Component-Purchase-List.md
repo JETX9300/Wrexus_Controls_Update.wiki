@@ -15,6 +15,7 @@
   * [Various Capacitors](#Various-Capacitors)
   * [Relays 5v Trigger](#Relays-5v-Trigger)
   * [RJ45 Jacks](#RJ45-Jacks)
+  * [74HC165 Shift Register](#74HC165-Shift-Register)
 * [Lighting](#Lighting)
   * [Individual WS2812B RGBW Lights](#Individual-WS2812B-RGBW-Lights)
   * [NeoPixel Stick](#NeoPixel-Stick)
@@ -197,6 +198,18 @@ Description
 
 Uses
 * Signal from the various circuit boards will be carried over cat5e cable (though not using ethernet protocol). Using the standard jacks will help make maintenance and hardware additions easier.
+
+
+## 74HC165 Shift Register
+<img src="https://www.mouser.com/images/texasinstruments/images/ITP_TI_PDIP-16_N_t.jpg" width="100" height="100">
+
+Description
+* 8 input parallel in serial out shift register.
+
+[Mouser Link](https://www.mouser.com/ProductDetail/595-SN74HC165NE4)
+
+Uses
+* These ICs will be used to expand the input IO of the Arduino Mega.  Mostly used to read the state of the over head switches
 
 
 # Lighting
