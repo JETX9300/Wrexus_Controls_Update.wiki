@@ -3,6 +3,10 @@
   * [Mini On/Off/On Momentary Switches](#Mini-OnOffOn-Momentary-Switches)
   * [Mini On/Off/On Switches](#Mini-OnOffOn-Switches)
   * [Mini On/Off Switches](#Mini-OnOff-Switches)
+  * [On/Off/On Momentary Switches](#OnOffOn-Momentary-Switches)
+  * [On/Off/On Switches](#OnOffOn-Switches)
+  * [On/Off Switches](#OnOff-Switches)
+  * [On/Off Safety Switches](#OnOff-Safety-Switches)
 * [Integrated Circuits/Parts](#Integrated-CircuitsParts)
   * [Dip IC Sockets](#Dip-IC-Sockets)
   * [Arduino Mega](#Arduino-Mega)
@@ -55,6 +59,54 @@ Description
 
 Uses
 * Used during testing.  These will be replaced with heavy duty switches for the final build.
+
+
+## On/Off/On Momentary Switches
+<img src="https://images-na.ssl-images-amazon.com/images/I/51g6UAKGfYL._AC_SL1000_.jpg" width="57" height="100">
+
+Description
+* Switches with 2 on positions and 1 off position.  The resting state of the switch is in the Off position.  When an on position is selected it will only remain on until the user lets go of the switch.  At that point the switch returns to the off state.
+
+[Amazon Link](https://www.amazon.com/gp/product/B00ZWWYUSY/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
+
+Uses
+* These switches will be used of any On/Off/On devices that will only need to be on for a moment. (i.e. directional lights or sunroof controls)
+
+
+## On/Off/On Switches
+<img src="https://images-na.ssl-images-amazon.com/images/I/51SqOZf3qRL._AC_SL1000_.jpg" width="60" height="100">
+
+Description
+* Switches with 2 on positions and 1 off position.  The switch will remain at the last position chosen.
+
+[Amazon Link](https://www.amazon.com/gp/product/B019GTQ9B4/ref=ppx_yo_dt_b_asin_title_o03_s02?ie=UTF8&psc=1)
+
+Uses
+* These switches will be used for all On/Off/Auto devices in the project.  They will mostly be in the over head consol
+
+
+## On/Off Switches
+<img src="https://images-na.ssl-images-amazon.com/images/I/51IDcH0G50L._AC_SL1000_.jpg" width="100" height="92">
+
+Description
+* Switches with 1 on position and 1 off position.  The switch will remain at the last position chosen.
+
+[Amazon Link](https://www.amazon.com/gp/product/B00ZWWYUCU/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
+
+Uses
+* These switched will be used for all On/Off control.
+
+
+## On/Off Safety Switches
+<img src="https://images-na.ssl-images-amazon.com/images/I/81W2jg94bjL._AC_SL1500_.jpg" width="100" height="100">
+
+Description
+* Switches with 1 on position and 1 off position.  When the switch cover is pushed down it also turns the switch to the Off position which is the default state.  To turn the switch on you must first move the safety cover.
+
+[Amazon Link](https://www.amazon.com/gp/product/B07QKFD7Z7/ref=ppx_yo_dt_b_asin_title_o03_s01?ie=UTF8&psc=1)
+
+Uses
+* These witches will be used for Modes or actions that you do not want to accidently change.
 
 
 # Integrated Circuits/Parts
