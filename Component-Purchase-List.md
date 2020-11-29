@@ -10,6 +10,7 @@
 * [Materials](#Materials)
   * [Solid Core 22awg Wire](#Solid-Core-22awg-Wire)
   * [Stranded 22awg Wire](#Stranded-22awg-Wire)
+  * [ABS Plastic Sheets (0.062in thick)](#ABS-Plastic-Sheets-0.062in-thick)
 
 # User Inputs
 
@@ -103,3 +104,15 @@ Description
 
 Uses
 * Used to connect from circuit boards to off board devices such as switches.
+
+
+## ABS Plastic Sheets (0.062in thick)
+<img src="https://images-na.ssl-images-amazon.com/images/I/71BpXmNKBLL._SL1500_.jpg" width="100" height="100">
+
+Description
+* 12in x 12in x 0.062in ABS plastic sheets.
+
+[Amazon Link](https://www.amazon.com/gp/product/B086TVM9T7/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
+
+Uses
+* Material to form around some of the area lighting and indicator lights
