@@ -14,6 +14,7 @@
   * [Various Circuit Boards](#Various-Circuit-Boards)
   * [Various Capacitors](#Various-Capacitors)
   * [Relays 5v Trigger](#Relays-5v-Trigger)
+  * [RJ45 Jacks](#RJ45-Jacks)
 * [Lighting](#Lighting)
   * [Individual WS2812B RGBW Lights](#Individual-WS2812B-RGBW-Lights)
   * [NeoPixel Stick](#NeoPixel-Stick)
@@ -184,6 +185,18 @@ Description
 
 Uses
 * Will be used in areas where space is an issue or there are not enough relays needed to add in a full TPIC6B595 board to drive outputs.
+
+
+## RJ45 Jacks
+<img src="https://images-na.ssl-images-amazon.com/images/I/71iLU-j12-L._AC_SL1500_.jpg" width="100" height="72">
+
+Description
+* RJ45 jack and breakout board.
+
+[Amazon Link](https://www.amazon.com/gp/product/B0120Q1WSU/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
+
+Uses
+* Signal from the various circuit boards will be carried over cat5e cable (though not using ethernet protocol). Using the standard jacks will help make maintenance and hardware additions easier.
 
 
 # Lighting
