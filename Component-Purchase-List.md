@@ -1,10 +1,11 @@
 # Navigation
 * [User Inputs](#User-Inputs)
-    * [Mini On/Off/On Momentary Switches](#Mini-On/Off/On-Momentary-Switches)
-    * [Mini On/Off/On Switches](#Mini-On/Off/On-Switches)
-* [Integrated Circuits / Parts](#Integrated-Circuits/Parts)
+    * [Mini On/Off/On Momentary Switches](#Mini-OnOffOn-Momentary-Switches)
+    * [Mini On/Off/On Switches](#Mini-OnOffOn-Switches)
+* [Integrated Circuits/Parts](#Integrated-CircuitsParts)
 * [Lighting](#Lighting)
     * [Individual WS2812B RGBW Lights](#Individual-WS2812B-RGBW-Lights)
+    * [NeoPixel Stick](#NeoPixel-Stick)
 * [Materials](#Materials)
 
 # User Inputs
@@ -37,6 +38,7 @@ Uses
 
 # Lighting
 
+
 ## Individual WS2812B RGBW Lights
 ![RGBW LED](https://images-na.ssl-images-amazon.com/images/I/612GhPQRO0L._AC_SL1100_.jpg)
 
@@ -46,7 +48,20 @@ Description
 [Amazon Link](https://www.amazon.com/gp/product/B07CBTMSTW/ref=ppx_yo_dt_b_asin_title_o05_s01?ie=UTF8&psc=1)
 
 Uses
-* Used mostly in testing
+* Used mostly in testing.
 * May be used for indicators but a 12v version may be looked into.
+
+
+## NeoPixel Stick
+![NeoPixel Stick](https://images-na.ssl-images-amazon.com/images/I/51yVpTDqH0L.jpg)
+
+Description
+* A stick of 8 RGB LEDs that are individually addressable.
+
+[Amazon Link](https://www.amazon.com/gp/product/B00IEDH26K/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
+
+Uses
+* Used for testing.
+
 
 # Materials
