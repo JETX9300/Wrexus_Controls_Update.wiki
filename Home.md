@@ -3,7 +3,7 @@
 ## Task Tracking
 * [Completed Tasks](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Task-Tracking#completed-tasks)
 * [Current Tasks](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Task-Tracking#current-task)
-* Future Tasks
+* [Future Tasks](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Task-Tracking#future-tasks)
 
 ## Purchasing
 * Component Purchase List
