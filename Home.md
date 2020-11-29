@@ -6,7 +6,7 @@
 * [Future Tasks](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Task-Tracking#future-tasks)
 
 ## Purchasing
-* Component Purchase List
+* [Component Purchase List](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Component-Purchase-List)
 
 ## Devices Controlled
 * Bumper Light Bar
