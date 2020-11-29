@@ -13,6 +13,7 @@
   * [Header Sockets Male & Female](#Header-Sockets-Male--Female)
   * [Various Circuit Boards](#Various-Circuit-Boards)
   * [Various Capacitors](#Various-Capacitors)
+  * [Relays 5v Trigger](#Relays-5v-Trigger)
 * [Lighting](#Lighting)
   * [Individual WS2812B RGBW Lights](#Individual-WS2812B-RGBW-Lights)
   * [NeoPixel Stick](#NeoPixel-Stick)
@@ -169,6 +170,18 @@ Uses
 
 Uses
 * NeoPixels and shift registers both call for capacitors to smooth out the power.
+
+
+## Relays 5v Trigger
+<img src="https://images-na.ssl-images-amazon.com/images/I/71oYyAoyO3L._AC_SL1500_.jpg" width="97" height="100">
+
+Description
+* Relay that can be triggered with 5v logic
+
+[Amazon Link](https://www.amazon.com/gp/product/B00E0NTPP4/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
+
+Uses
+* Will be used in areas where space is an issue or there are not enough relays needed to add in a full TPIC6B595 board to drive outputs.
 
 
 # Lighting
