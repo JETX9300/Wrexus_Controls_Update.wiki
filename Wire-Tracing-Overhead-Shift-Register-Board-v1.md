@@ -29,10 +29,10 @@
 1. GND      <- [Arduino Mega Pin GND.1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#power)
 1. QH       -> [Overhead Shift Register Board v1 - Shift 0 - Pin SER](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-0)
 1. SER      <- [Overhead Shift Register Board v1 - Shift 2 - Pin QH](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-2)
-1. A        <- Switch Input
-1. B        <- Switch Input
-1. C        <- Switch Input
-1. D        <- Switch Input
+1. A        <- [Switch 4 Pin 2](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-4---head-unit)
+1. B        <- [Switch 4 Pin 0](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-4---head-unit)
+1. C        <- [Switch 5 Pin 2](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-5---head-unit-dimmer)
+1. D        <- [Switch 5 Pin 0](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-5---head-unit-dimmer)
 1. CLK INH  <- [Arduino Mega Pin 25](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#digital)
 1. VCC      <- [Arduino Mega Pin 5V.1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#power)
 
