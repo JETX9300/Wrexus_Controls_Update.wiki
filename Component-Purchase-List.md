@@ -9,6 +9,7 @@
   * [NeoPixel Stick](#NeoPixel-Stick)
 * [Materials](#Materials)
   * [Solid Core 22awg Wire](#Solid-Core-22awg-Wire)
+  * [Stranded 22awg Wire](#Stranded-22awg-Wire)
 
 # User Inputs
 
@@ -90,3 +91,15 @@ Description
 
 Uses
 * Used to make jumper connections on prototype circuit boards.
+
+
+## Stranded 22awg Wire
+<img src="https://images-na.ssl-images-amazon.com/images/I/61zjvpkCNBL._AC_SL1000_.jpg" width="100" height="83">
+
+Description
+* Multiple rolls of stranded core 22awg wire.
+
+[Amazon Link](https://www.amazon.com/gp/product/B0815ZDD5H/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
+
+Uses
+* Used to connect from circuit boards to off board devices such as switches.
