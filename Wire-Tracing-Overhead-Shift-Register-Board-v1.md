@@ -11,10 +11,10 @@
 1. GND      <- [Arduino Mega Pin GND.1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#power)
 1. QH       -> [Arduino Mega Pin 27](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#digital)
 1. SER      <- [Overhead Shift Register Board v1 - Shift 1 - Pin QH](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-1)
-1. A        -> Switch Input
-1. B        -> Switch Input
-1. C        -> Switch Input
-1. D        -> Switch Input
+1. A        -> [Switch 0 Pin 2](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-0---bumper-light-bar)
+1. B        -> [Switch 0 Pin 0](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-0---bumper-light-bar)
+1. C        -> [Switch 1 Pin 2](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-1---main-light-bar)
+1. D        -> [Switch 1 Pin 0](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Switches#switch-1---main-light-bar)
 1. CLK INH  <- [Arduino Mega Pin 25](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#digital)
 1. VCC      <- [Arduino Mega Pin 5V.1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#power)
 
