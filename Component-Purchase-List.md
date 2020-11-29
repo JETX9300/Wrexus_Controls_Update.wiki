@@ -12,7 +12,7 @@
 # User Inputs
 
 ## Mini On/Off/On Momentary Switches
-![Switch](https://images-na.ssl-images-amazon.com/images/I/51soshMW-QL._AC_SL1000_.jpg)
+<img src="https://images-na.ssl-images-amazon.com/images/I/51soshMW-QL._AC_SL1000_.jpg" width="47" height="100">
 
 Description
 * Miniature switches with 2 on positions and 1 off position.  The resting state of the switch is in the Off position.  When an on position is selected it will only remain on until the user lets go of the switch.  At that point the switch returns to the off state.
@@ -23,7 +23,7 @@ Uses
 * Used during testing.  These will be replaced with heavy duty switches for the final build.
 
 ## Mini On/Off/On Switches
-![Switch](https://images-na.ssl-images-amazon.com/images/I/51soshMW-QL._AC_SL1000_.jpg)
+<img src="https://images-na.ssl-images-amazon.com/images/I/51soshMW-QL._AC_SL1000_.jpg" width="47" height="100">
 
 Description
 * Miniature switches with 2 on positions and 1 off position.  The switch will remain at the last position chosen.
@@ -37,7 +37,7 @@ Uses
 # Integrated Circuits/Parts
 
 ## Dip IC Sockets
-![Dip IC Sockets](https://images-na.ssl-images-amazon.com/images/I/71yocNvvRPL._AC_SL1500_.jpg)
+<img src="https://images-na.ssl-images-amazon.com/images/I/71n43cAyWUL._AC_SL1500_.jpg" width="100" height="72">
 
 Description
 * Assorted dip sockets that allow for Integrated Circuits to be installed and uninstalled without soldering. The socket itself must obviously be soldered.
@@ -52,7 +52,8 @@ Uses
 
 
 ## Individual WS2812B RGBW Lights
-![RGBW LED](https://images-na.ssl-images-amazon.com/images/I/612GhPQRO0L._AC_SL1100_.jpg)
+<img src="https://images-na.ssl-images-amazon.com/images/I/612GhPQRO0L._AC_SL1100_.jpg" width="96" height="100">
+
 
 Description
 * RGBW lights that can be broken apart and used individually.
@@ -65,7 +66,7 @@ Uses
 
 
 ## NeoPixel Stick
-![NeoPixel Stick](https://images-na.ssl-images-amazon.com/images/I/51yVpTDqH0L.jpg)
+<img src="https://images-na.ssl-images-amazon.com/images/I/51yVpTDqH0L.jpg" width="100" height="75">
 
 Description
 * A stick of 8 RGB LEDs that are individually addressable.
