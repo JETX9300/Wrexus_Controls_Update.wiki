@@ -24,6 +24,8 @@
     * Mockup Layout v1
     * ![Mockup Layout v1](https://i.imgur.com/jxxdDb0l.jpg)
 
+* Build Overhead Shift Register v2 board
+
 # Future Tasks
 [Back to Completed Tasks](#Completed-Tasks)
 [Back to Current Tasks](#Current-Tasks)
