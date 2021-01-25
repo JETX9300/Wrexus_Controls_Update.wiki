@@ -22,17 +22,17 @@ Numbering goes from Drivers side to Passenger side, Front to Back.  Pin numberin
 * Pin 1 | Power <- [Arduino Mega Pin 5V.1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#power)
 * Pin 2 | On    -> [Shift 0 Pin 5](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-0)
 
-# Switch 4 - Head Unit
+# Switch 4 - GMRS Radio
 * Pin 0 | Auto  -> [Shift 1 Pin 12](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-1)
 * Pin 1 | Power <- [Arduino Mega Pin 5V.1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#power)
 * Pin 2 | On    -> [Shift 1 Pin 11](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-1)
 
-# Switch 5 - Head Unit Dimmer
+# Switch 5 - Tunes Radio
 * Pin 0 | Auto  -> [Shift 1 Pin 14](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-1)
 * Pin 1 | Power <- [Arduino Mega Pin 5V.1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#power)
 * Pin 2 | On    -> [Shift 1 Pin 13](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-1)
 
-# Switch 6 - GMRS
+# Switch 6 - Night Signal
 * Pin 0 | Auto  -> [Shift 1 Pin 4](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-1)
 * Pin 1 | Power <- [Arduino Mega Pin 5V.1](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Arduino-Mega#power)
 * Pin 2 | On    -> [Shift 1 Pin 3](https://github.com/JETX9300/Wrexus_Controls_Update/wiki/Wire-Tracing-Overhead-Shift-Register-Board-v1#shift-register-1)
